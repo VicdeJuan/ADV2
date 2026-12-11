@@ -14,11 +14,18 @@
       </jdbc-additional-properties>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
-    <data-source source="LOCAL" name="botanicov2.sqlite" uuid="39349344-7641-4ef4-a01f-c5e7f017b0e4">
+    <data-source source="LOCAL" name="botanico.sqlite" uuid="782a83e2-8d32-4283-865f-588847bbb462">
       <driver-ref>sqlite.xerial</driver-ref>
       <synchronize>true</synchronize>
       <jdbc-driver>org.sqlite.JDBC</jdbc-driver>
-      <jdbc-url>jdbc:sqlite:botanicov2.sqlite</jdbc-url>
+      <jdbc-url>jdbc:sqlite:D:\Users\victor.dejuan\Documents\ADV2\RA2 - JDBC\Teoría\botanico.sqlite</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="botanico_v115.sqlite" uuid="8b3b5b4f-78ac-440f-bdce-9be75298074a">
+      <driver-ref>sqlite.xerial</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>org.sqlite.JDBC</jdbc-driver>
+      <jdbc-url>jdbc:sqlite:botanico_v115.sqlite</jdbc-url>
       <working-dir>$ProjectFileDir$</working-dir>
     </data-source>
   </component>

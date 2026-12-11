@@ -2,5 +2,6 @@
 <project version="4">
   <component name="DataSourcePerFileMappings">
     <file url="file://$PROJECT_DIR$/sql/prepararMySQL.sql" value="66d88f04-beb5-4940-8203-3752b476e0e5" />
+    <file url="file://$PROJECT_DIR$/sql/sqlite/01-esquema.sql" value="8b3b5b4f-78ac-440f-bdce-9be75298074a" />
   </component>
 </project>
